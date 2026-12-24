@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>Data Detective | Investigation Centre</title>
+
+		<link rel="stylesheet" href="style.css" />
+	</head>
+
+	<body>
+		<div class="app-container">
+			<header class="topbar">
+				<div class="brand">
+					<span class="brand-icon">🔎</span>
+					<div>
+						<h1>DATA DETECTIVE</h1>
+						<p>Investigation Command Centre</p>
+					</div>
+				</div>
+
+				<div class="system-status">
+					<span class="status-dot"></span>
+					SYSTEM ONLINE
+				</div>
+			</header>
+
+			<main>
+				<section class="welcome">
+					<p class="eyebrow">YOUR FIRST INVESTIGATION</p>
+					<h2>Welcome, Detective.</h2>
+					<p>
+						Every dataset has a story. Your job is to uncover what others miss.
+					</p>
+				</section>
+
+				<section class="stats-grid">
+					<div class="stat-card">
+						<span class="stat-icon">📁</span>
+						<p>Records Reviewed</p>
+						<h3 id="records-count">120</h3>
+					</div>
+
+					<div class="stat-card">
+						<span class="stat-icon">⚠️</span>
+						<p>Issues Detected</p>
+						<h3 id="issues-count">12</h3>
+					</div>
+
+					<div class="stat-card">
+						<span class="stat-icon">✅</span>
+						<p>Records Passed</p>
+						<h3 id="passed-count">108</h3>
+					</div>
+
+					<div class="stat-card">
+						<span class="stat-icon">🏆</span>
+						<p>Detective Level</p>
+						<h3>Level 1</h3>
+					</div>
+				</section>
+
+				<section class="investigation-section">
+					<div class="section-heading">
+						<div>
+							<p class="eyebrow">ACTIVE INVESTIGATIONS</p>
+							<h2>Open Cases</h2>
+						</div>
+						<span class="case-count">03 CASES</span>
+					</div>
+
+					<div class="case-grid">
+						<div class="case-card">
+							<span class="case-number">CASE 001</span>
+							<h3>Missing Data</h3>
+							<p>Find records where important information is missing.</p>
+							<button onclick="investigate('missing')">Investigate →</button>
+						</div>
+
+						<div class="case-card">
+							<span class="case-number">CASE 002</span>
+							<h3>Duplicate Identity</h3>
+							<p>Find records that appear more than once.</p>
+							<button onclick="investigate('duplicate')">Investigate →</button>
+						</div>
+
+						<div class="case-card">
+							<span class="case-number">CASE 003</span>
+							<h3>Date Anomaly</h3>
+							<p>Find suspicious or inconsistent dates.</p>
+							<button onclick="investigate('dates')">Investigate →</button>
+						</div>
+					</div>
+				</section>
+
+				<section class="result-section" id="result-section">
+					<h2>Investigation Results</h2>
+					<p id="result-message">
+						Select an open case above to begin your investigation.
+					</p>
+				</section>
+			</main>
+
+			<footer>DATA DETECTIVE © 2026 | TRAINING SIMULATION</footer>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>
