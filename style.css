@@ -263,3 +263,43 @@ footer {
 		font-size: 9px;
 	}
 }
+
+/* PARTICIPANT DATA TABLE */
+
+.table-wrapper {
+	overflow-x: auto;
+	margin-top: 25px;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 12px;
+	text-align: left;
+}
+
+th {
+	color: #a78bfa;
+	padding: 14px 10px;
+	border-bottom: 1px solid #334155;
+}
+
+td {
+	padding: 14px 10px;
+	border-bottom: 1px solid #26334d;
+	color: #cbd5e1;
+}
+
+tr:hover {
+	background: #1e293b;
+}
+
+.status-pass {
+	color: #4ade80;
+	font-weight: 700;
+}
+
+.status-flagged {
+	color: #fbbf24;
+	font-weight: 700;
+}
