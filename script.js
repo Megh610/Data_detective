@@ -4,7 +4,7 @@ const cases = {
 	missing: {
 		title: "CASE 001 — Missing Data",
 		message:
-			"Investigation complete! We found 5 records with missing information. These records require further review.",
+			"Investigation complete! We found x records with missing data. Needs further review!",
 	},
 
 	duplicate: {
