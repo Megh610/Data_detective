@@ -93,12 +93,19 @@ const duplicateRecords = participants.filter((record) => {
 });
 
 // Find suspicious dates
-if (!record.visitDate) {
-	return false;
-}
+
 const dateAnomalies = participants.filter((record) => {
+	// Ignore missing visit dates.
+	// These are already handled by missingRecords.
+
+	if (!record.visitDate) {
+		return false;
+	}
+
 	const consent = new Date(record.consentDate);
 	const visit = new Date(record.visitDate);
+
+	// Check for invalid dates or visits before consent.
 
 	return isNaN(visit.getTime()) || visit < consent;
 });
